@@ -1,0 +1,11 @@
+{
+  "generator.hyperslice.hyperslice": "Hyperslice 4D",
+  "key.categories.hyperslice": "Hyperslice (4D)",
+  "key.hyperslice.rotate_modifier": "Hold + Scroll: Rotate Slice",
+  "key.hyperslice.cycle_plane": "Cycle Rotation Plane (XW/YW/ZW)",
+  "key.hyperslice.move_w_pos": "Move Through W (+)",
+  "key.hyperslice.move_w_neg": "Move Through W (-)",
+  "key.hyperslice.reset": "Reset Slice Orientation",
+  "key.hyperslice.debug": "Toggle 4D Debug Info",
+  "key.hyperslice.config": "Open Hyperslice Settings"
+}
