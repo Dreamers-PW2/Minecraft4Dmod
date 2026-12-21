@@ -1,7 +1,7 @@
 # 4D World Mod (Fabric 1.20.1)
 
 > ⚠️ **CRITICAL STABILITY WARNING**
-> **This mod is extremely unstable and can cause a computer to freeze. I suggest closing important applications in the background or running this mod within a virtual machine to prevent data corruption if the mod were to freeze a computer.
+> **This mod is extremely unstable on its own and can cause a computer to freeze. I highly suggest to pair this mod with a ton of optimization mods as they reduce crashes by a huge amount but make sure to close important applications in the background or running the mod in a VM encase of a crash.
 
 ## About This Mod
 This is an experimental **Fabric 1.20.1** mod designed to generate and simulate a 4D Minecraft world, allowing the player to navigate and interact within a controllable 3D slice of a 4-dimensional space. 
